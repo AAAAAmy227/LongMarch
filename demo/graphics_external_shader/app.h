@@ -36,6 +36,8 @@ class Application {
 
   std::unique_ptr<grassland::graphics::Shader> callable_shader_;
 
+  std::unique_ptr<grassland::graphics::Shader> volume_shader_;
+
   std::unique_ptr<grassland::graphics::AccelerationStructure> triangle_blas_;
   std::unique_ptr<grassland::graphics::AccelerationStructure> sphere_blas_;
   std::unique_ptr<grassland::graphics::AccelerationStructure> tlas_;

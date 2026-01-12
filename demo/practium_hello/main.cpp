@@ -168,9 +168,9 @@ int main() {
     ImGui::SetNextWindowPos({0, 0}, ImGuiCond_Once);
     ImGui::SetNextWindowBgAlpha(0.3);
     ImGui::Begin("Settings", nullptr, ImGuiWindowFlags_AlwaysAutoResize);
-    if (ImGui::Checkbox("Day Light", &day_light)) {
+    /*if (ImGui::Checkbox("Day Light", &day_light)) {
       scene.GetRenderScene()->SetEntityActive(area_light, day_light);
-    }
+    }*/
     ImGui::Checkbox("Pause", &pause);
     ImGui::Checkbox("Ray Tracing", &ray_tracing);
     if (ray_tracing && !core_->DeviceRayTracingSupport()) {
